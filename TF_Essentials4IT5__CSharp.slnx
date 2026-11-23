@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Demonstrations/">
+    <Project Path="DemoFonctions/DemoFonctions.csproj" />
+  </Folder>
+  <Folder Name="/Exercices/">
+    <Project Path="ExercicesCollectionP1E4/ExercicesCollectionP1E4.csproj" />
+    <Project Path="ExercicesCollectionP3E8/ExercicesCollectionP3E8.csproj" />
+  </Folder>
+</Solution>
