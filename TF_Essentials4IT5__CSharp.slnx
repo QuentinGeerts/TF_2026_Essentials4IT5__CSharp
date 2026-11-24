@@ -1,8 +1,12 @@
 <Solution>
   <Folder Name="/Demonstrations/">
     <Project Path="DemoFonctions/DemoFonctions.csproj" />
+    <Project Path="DemoStructures/DemoStructures.csproj" Id="6263c36a-17f9-4939-ad6e-c016f558e428" />
   </Folder>
   <Folder Name="/Exercices/">
+    <Project Path="ExerciceFunctionsP1E1/ExerciceFunctionsP1E1.csproj" Id="fb578475-74c1-4db0-b88d-35c692c48c1b" />
+    <Project Path="ExerciceFunctionsP1E2/ExerciceFunctionsP1E2.csproj" Id="fd161817-3c72-41ec-b4c2-b539209e7fe1" />
+    <Project Path="ExerciceFunctionsP3E7/ExerciceFunctionsP3E7.csproj" Id="8f16f79d-2ba9-44a7-9960-3ec4e6783cb7" />
     <Project Path="ExercicesCollectionP1E4/ExercicesCollectionP1E4.csproj" />
     <Project Path="ExercicesCollectionP3E8/ExercicesCollectionP3E8.csproj" />
   </Folder>
